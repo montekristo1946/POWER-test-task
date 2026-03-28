@@ -4,11 +4,37 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_SolutionItems", "_Solution
 	ProjectSection(SolutionItems) = preProject
 		..\LICENSE = ..\LICENSE
 		..\README.md = ..\README.md
+		..\Directory.Build.props = ..\Directory.Build.props
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherInformant.Infoprovider", "WeatherInformant.Infoprovider\WeatherInformant.Infoprovider.csproj", "{7DE9C97E-6D35-4749-8561-24208E255A87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherInformant.UI", "WeatherInformant.UI\WeatherInformant.UI.csproj", "{B7827909-768E-4AE3-8855-DF15B45884BC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{BD013485-33ED-40E8-A073-CEE12F11ED5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherInformant.Infoprovider.Tests", "WeatherInformant.Infoprovider.Tests\WeatherInformant.Infoprovider.Tests.csproj", "{6D4726F6-A66F-4164-B861-B32E88335B07}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DE9C97E-6D35-4749-8561-24208E255A87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DE9C97E-6D35-4749-8561-24208E255A87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DE9C97E-6D35-4749-8561-24208E255A87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DE9C97E-6D35-4749-8561-24208E255A87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7827909-768E-4AE3-8855-DF15B45884BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7827909-768E-4AE3-8855-DF15B45884BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7827909-768E-4AE3-8855-DF15B45884BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7827909-768E-4AE3-8855-DF15B45884BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D4726F6-A66F-4164-B861-B32E88335B07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D4726F6-A66F-4164-B861-B32E88335B07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D4726F6-A66F-4164-B861-B32E88335B07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D4726F6-A66F-4164-B861-B32E88335B07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6D4726F6-A66F-4164-B861-B32E88335B07} = {BD013485-33ED-40E8-A073-CEE12F11ED5E}
 	EndGlobalSection
 EndGlobal

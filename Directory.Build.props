@@ -3,14 +3,6 @@
         <TargetFrameworkVersion>net10.0</TargetFrameworkVersion>
         <TargetIntegraitonComponentFrameworkVersion>net8.0</TargetIntegraitonComponentFrameworkVersion>
 
-        <!--   Cvlab-->
-        <CvLabFrameworkRebusVersion>[1.0.18,2)</CvLabFrameworkRebusVersion>
-        <CvLabFrameworkConsulVersion>[1.0.16,2)</CvLabFrameworkConsulVersion>
-        <CvLabFrameworkFineSagaVersion>[1.0.15]</CvLabFrameworkFineSagaVersion>
-        <SensorProcessingExternalVersion>[25.1128.1022]</SensorProcessingExternalVersion>
-        <RailOCRExternalVersion>[25.1017.853]</RailOCRExternalVersion>
-        <DocumentServiceExternalVersion>[25.1108.1357]</DocumentServiceExternalVersion>
-
         <!--   Serilog-->
         <SerilogVersion>[4.3.0,5.0.0)</SerilogVersion>
         <SerilogEnrichersEnvironmentVersion>[3.0.1,4)</SerilogEnrichersEnvironmentVersion>
