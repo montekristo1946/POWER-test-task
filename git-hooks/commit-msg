@@ -1,0 +1,11 @@
+#!/bin/sh
+
+MESSAGE=$(cat "$1")
+PATTERN="^#[0-9]+ .+"
+
+if ! echo "$MESSAGE" | grep -qE "$PATTERN"; then
+  echo "Ошибка: коммит должен быть в формате  '#issue описание'."
+  echo "Примеры:"
+  echo "  #42 исправить баг"
+  exit 1
+fi

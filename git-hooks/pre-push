@@ -1,0 +1,14 @@
+#!/bin/sh
+
+while read local_ref local_sha remote_ref remote_sha
+do
+  branch_name=$(git rev-parse --abbrev-ref HEAD)
+  
+  if ! echo "$branch_name" | grep -qE "^(Master|Dev|Issues)\/#([0-9].+|[0-9]+)"; then
+    echo "Ошибка: название ветки должно соответствовать шаблону: <тип>/<описание>"
+    echo "Допустимые типы: Master Dev Issues /#xxx"
+    exit 1
+  fi
+done
+
+exit 0
